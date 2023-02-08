@@ -1,7 +1,7 @@
 ### やったこと
 - slackのチャンネルで始め方をみた
 - リポジトリをforkした
-- 実行環境構築
+- 実行環境構築 ( [#1](https://github.com/kn-moe/sample-vending-machine/pull/1) )
   - Dockerfile作成
     - phpのimageどれがいいのかが、知見がなくて手間取った
       - とりあえず慣れていてわかりやすいapache入りのものにした 
